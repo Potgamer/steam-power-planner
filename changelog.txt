@@ -1,0 +1,58 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.7
+Date: 2026-12-13
+  Changes:
+    - Erste öffentliche Beta-Version.
+    - Eigenständiges Portal-Thumbnail und MIT-Lizenz ergänzt.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.6
+Date: 2026-12-13
+  Features:
+    - Eigene Untergruppe für die Turbinenplanung ergänzt.
+    - Turbinenbedarf für aktuelle Last, Durchschnitt, Median, bisherige Spitze und Volllast.
+    - Echter Median aus den 300 Messpunkten der 10-Minuten-Statistik.
+    - Passende vorhandene Generatoren werden im aktiven Netz automatisch gezählt.
+    - Bilanz zur Spitze und Volllast zeigt Reserve oder Fehlmenge.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.5
+Date: 2026-12-13
+  Bugfixes:
+    - Factorio-2.1-Methode get_max_energy_usage statt des entfernten alten Felds verwendet.
+    - Qualitätsstufe wird direkt an die Maximalverbrauchsmethode übergeben.
+    - Volllast kann nicht mehr unter aktueller, durchschnittlicher oder gemessener Spitzenlast liegen.
+    - Unsichere Verbraucher werden nicht mehr allein wegen ihres Ruheverbrauchs als vollständig erfasst gezählt.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.4
+Date: 2026-12-13
+  Changes:
+    - Der Rechner öffnet sich nun in einem separaten, zentrierten Fenster.
+    - Das Fenster ist verschiebbar und besitzt einen Scrollbereich.
+    - Höhe und Breite werden an die Bildschirmauflösung und UI-Skalierung angepasst.
+    - Neben der Stromübersicht bleibt nur der kompakte Öffnen-Button.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.3
+Date: 2026-12-13
+  Changes:
+    - Leerzeichen statt Punkten als eindeutige Tausendertrennung.
+    - Drei Dezimalstellen für MW-Werte.
+    - Einheiten direkt hinter allen berechneten Werten ergänzt.
+    - Erläuterung des Zahlenformats im Rechner ergänzt.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026-12-13
+  Bugfixes:
+    - Ergebnisfelder in verschachtelten GUI-Tabellen werden nun korrekt aktualisiert.
+    - Erkennung des ausgewählten Strommasts robuster gemacht.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 2026-12-13
+  Changes:
+    - Zielversion auf Factorio 2.1 angehoben.
+    - Verbundene Teilnetze werden über LuaElectricNetwork gemeinsam analysiert.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-13
+  Features:
+    - Stromnetzanalyse direkt neben der elektrischen Netzansicht.
+    - Aktuelle, durchschnittliche, gemessene Spitzen- und theoretische Volllast.
+    - Dampf-, Tank-, Zugladungs- und Turbinenberechnung.
