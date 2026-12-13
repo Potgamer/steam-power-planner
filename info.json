@@ -1,0 +1,11 @@
+{
+  "name": "steam-power-planner",
+  "version": "0.1.7",
+  "title": "Dampf-Leistungsrechner (Beta)",
+  "author": "Steam Power Planner contributors",
+  "description": "Beta: Analysiert Factorio-2.1-Stromnetze und berechnet Dampfbedarf, Speicher, Zugladungen sowie Generatorbedarf für Durchschnitt, Median, Spitze und theoretische Volllast.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1"
+  ]
+}
