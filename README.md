@@ -1,6 +1,6 @@
-# Dampf-Leistungsrechner 0.1.7 (Beta)
+# Steam Power Planner 0.1.8 (Beta)
 
-Erste testbare Factorio-2.1-Version des Stromnetz- und Dampfrechners.
+Öffentliche Beta des Stromnetz- und Dampfrechners für Factorio 2.1.
 
 ## Installation
 
@@ -27,9 +27,22 @@ Der kleine Button bleibt an der Stromübersicht. Der Rechner selbst öffnet sich
 - Eindeutiges Zahlenformat mit Leerzeichen als Tausendertrennung und Komma als Dezimaltrennung
 - Kompaktes, verschiebbares Rechnerfenster mit auflösungsabhängiger Höhe und Scrollbereich
 
+## Sprachen / Languages
+
+- Deutsch (`de`)
+- English (`en`)
+- 中文（简体）(`zh-CN`)
+- Español (`es-ES`)
+- العربية (`ar`)
+- Français (`fr`)
+- Português do Brasil (`pt-BR`)
+- Bahasa Indonesia (`id`)
+- Русский (`ru`)
+- 日本語 (`ja`)
+
 ## Annahmen und Grenzen
 
-- Zielversion ist Factorio 2.1. Die Benutzeroberfläche und Berechnungen wurden vom Nutzer mit Version 0.1.6 in Factorio getestet. Version 0.1.7 ergänzt vor allem Veröffentlichungsdateien und Metadaten; ein automatisierter Spieltest wurde nicht durchgeführt.
+- Zielversion ist Factorio 2.1. Die Benutzeroberfläche und Berechnungen wurden vom Nutzer mit Version 0.1.6 in Factorio getestet. Version 0.1.8 ergänzt zehn Sprachpakete; ein automatisierter Spieltest wurde nicht durchgeführt.
 - Die theoretische Volllast wird beim Öffnen beziehungsweise über **Neu analysieren** berechnet. Auf sehr großen Oberflächen kann diese Analyse kurz ruckeln, weil die MVP-Version die Entitäten der Oberfläche durchsucht.
 - Akkumulatorladung ist von der theoretischen Verbraucherlast ausgeschlossen.
 - Der Rechner nutzt standardmäßig 97 kJ pro Einheit 500-°C-Dampf und 5,82 MW pro Dampfturbine. Beide Werte sind im Fenster änderbar.

@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.8
+Date: 2026-12-14
+  Features:
+    - Zehn vollständig angelegte Oberflächensprachen.
+    - Lokalisierter Modname und lokalisierte Modbeschreibung ergänzt.
+    - Englische Standardmetadaten und dokumentierte Sprachliste ergänzt.
+---------------------------------------------------------------------------------------------------
 Version: 0.1.7
 Date: 2026-12-13
   Changes:
