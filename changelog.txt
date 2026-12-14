@@ -2,64 +2,95 @@
 Version: 0.1.8
 Date: 2026-12-14
   Features:
-    - Zehn vollständig angelegte Oberflächensprachen.
-    - Lokalisierter Modname und lokalisierte Modbeschreibung ergänzt.
-    - Englische Standardmetadaten und dokumentierte Sprachliste ergänzt.
+    - DE: Zehn vollständig angelegte Oberflächensprachen.
+    - EN: Added ten complete interface languages.
+    - DE: Lokalisierter Modname und lokalisierte Modbeschreibung ergänzt.
+    - EN: Added a localised mod name and mod description.
+    - DE: Englische Standardmetadaten und dokumentierte Sprachliste ergänzt.
+    - EN: Added English default metadata and a documented language list.
+    - DE: Der gesamte Änderungsverlauf ist jetzt auf Deutsch und Englisch verfügbar.
+    - EN: The complete changelog is now available in German and English.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.7
 Date: 2026-12-13
   Changes:
-    - Erste öffentliche Beta-Version.
-    - Eigenständiges Portal-Thumbnail und MIT-Lizenz ergänzt.
+    - DE: Erste öffentliche Beta-Version.
+    - EN: First public beta release.
+    - DE: Eigenständiges Portal-Thumbnail und MIT-Lizenz ergänzt.
+    - EN: Added an original portal thumbnail and the MIT License.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.6
 Date: 2026-12-13
   Features:
-    - Eigene Untergruppe für die Turbinenplanung ergänzt.
-    - Turbinenbedarf für aktuelle Last, Durchschnitt, Median, bisherige Spitze und Volllast.
-    - Echter Median aus den 300 Messpunkten der 10-Minuten-Statistik.
-    - Passende vorhandene Generatoren werden im aktiven Netz automatisch gezählt.
-    - Bilanz zur Spitze und Volllast zeigt Reserve oder Fehlmenge.
+    - DE: Eigene Untergruppe für die Turbinenplanung ergänzt.
+    - EN: Added a dedicated turbine-planning section.
+    - DE: Turbinenbedarf für aktuelle Last, Durchschnitt, Median, bisherige Spitze und Volllast.
+    - EN: Added turbine requirements for current load, average, median, measured peak and full load.
+    - DE: Echter Median aus den 300 Messpunkten der 10-Minuten-Statistik.
+    - EN: Added a true median calculated from the 300 samples in the 10-minute statistics.
+    - DE: Passende vorhandene Generatoren werden im aktiven Netz automatisch gezählt.
+    - EN: Matching installed generators are counted automatically in the active network.
+    - DE: Bilanz zur Spitze und Volllast zeigt Reserve oder Fehlmenge.
+    - EN: Peak and full-load balances show available reserve or missing capacity.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.5
 Date: 2026-12-13
   Bugfixes:
-    - Factorio-2.1-Methode get_max_energy_usage statt des entfernten alten Felds verwendet.
-    - Qualitätsstufe wird direkt an die Maximalverbrauchsmethode übergeben.
-    - Volllast kann nicht mehr unter aktueller, durchschnittlicher oder gemessener Spitzenlast liegen.
-    - Unsichere Verbraucher werden nicht mehr allein wegen ihres Ruheverbrauchs als vollständig erfasst gezählt.
+    - DE: Factorio-2.1-Methode get_max_energy_usage statt des entfernten alten Felds verwendet.
+    - EN: Uses the Factorio 2.1 get_max_energy_usage method instead of the removed legacy field.
+    - DE: Qualitätsstufe wird direkt an die Maximalverbrauchsmethode übergeben.
+    - EN: Passes the quality level directly to the maximum-consumption method.
+    - DE: Volllast kann nicht mehr unter aktueller, durchschnittlicher oder gemessener Spitzenlast liegen.
+    - EN: Full load can no longer be lower than the current, average or measured peak load.
+    - DE: Unsichere Verbraucher werden nicht mehr allein wegen ihres Ruheverbrauchs als vollständig erfasst gezählt.
+    - EN: Uncertain consumers are no longer treated as fully counted solely because they expose idle consumption.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.4
 Date: 2026-12-13
   Changes:
-    - Der Rechner öffnet sich nun in einem separaten, zentrierten Fenster.
-    - Das Fenster ist verschiebbar und besitzt einen Scrollbereich.
-    - Höhe und Breite werden an die Bildschirmauflösung und UI-Skalierung angepasst.
-    - Neben der Stromübersicht bleibt nur der kompakte Öffnen-Button.
+    - DE: Der Rechner öffnet sich nun in einem separaten, zentrierten Fenster.
+    - EN: The calculator now opens in a separate centred window.
+    - DE: Das Fenster ist verschiebbar und besitzt einen Scrollbereich.
+    - EN: The window is movable and includes a scrollable area.
+    - DE: Höhe und Breite werden an Bildschirmauflösung und UI-Skalierung angepasst.
+    - EN: Height and width adapt to the screen resolution and interface scale.
+    - DE: Neben der Stromübersicht bleibt nur der kompakte Öffnen-Button.
+    - EN: Only the compact open button remains beside the electric-network view.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.3
 Date: 2026-12-13
   Changes:
-    - Leerzeichen statt Punkten als eindeutige Tausendertrennung.
-    - Drei Dezimalstellen für MW-Werte.
-    - Einheiten direkt hinter allen berechneten Werten ergänzt.
-    - Erläuterung des Zahlenformats im Rechner ergänzt.
+    - DE: Leerzeichen statt Punkten als eindeutige Tausendertrennung.
+    - EN: Uses spaces instead of periods as an unambiguous thousands separator.
+    - DE: Drei Dezimalstellen für MW-Werte.
+    - EN: Shows three decimal places for MW values.
+    - DE: Einheiten direkt hinter allen berechneten Werten ergänzt.
+    - EN: Added units directly after every calculated value.
+    - DE: Erläuterung des Zahlenformats im Rechner ergänzt.
+    - EN: Added an explanation of the number format to the calculator.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.2
 Date: 2026-12-13
   Bugfixes:
-    - Ergebnisfelder in verschachtelten GUI-Tabellen werden nun korrekt aktualisiert.
-    - Erkennung des ausgewählten Strommasts robuster gemacht.
+    - DE: Ergebnisfelder in verschachtelten GUI-Tabellen werden nun korrekt aktualisiert.
+    - EN: Result fields inside nested GUI tables are now updated correctly.
+    - DE: Erkennung des ausgewählten Strommasts robuster gemacht.
+    - EN: Made detection of the selected electric pole more robust.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.1
 Date: 2026-12-13
   Changes:
-    - Zielversion auf Factorio 2.1 angehoben.
-    - Verbundene Teilnetze werden über LuaElectricNetwork gemeinsam analysiert.
+    - DE: Zielversion auf Factorio 2.1 angehoben.
+    - EN: Updated the target version to Factorio 2.1.
+    - DE: Verbundene Teilnetze werden über LuaElectricNetwork gemeinsam analysiert.
+    - EN: Connected subnetworks are analysed together through LuaElectricNetwork.
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.0
 Date: 2026-12-13
   Features:
-    - Stromnetzanalyse direkt neben der elektrischen Netzansicht.
-    - Aktuelle, durchschnittliche, gemessene Spitzen- und theoretische Volllast.
-    - Dampf-, Tank-, Zugladungs- und Turbinenberechnung.
+    - DE: Stromnetzanalyse direkt neben der elektrischen Netzansicht.
+    - EN: Added electric-network analysis directly beside the electric-network view.
+    - DE: Aktuelle, durchschnittliche, gemessene Spitzen- und theoretische Volllast.
+    - EN: Added current, average, measured peak and theoretical full load.
+    - DE: Dampf-, Tank-, Zugladungs- und Turbinenberechnung.
+    - EN: Added calculations for steam, storage tanks, train loads and turbines.
